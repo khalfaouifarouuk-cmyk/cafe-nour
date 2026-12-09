@@ -8,9 +8,9 @@ const MENU_ITEMS = {
     { name: "Americano", desc: "Espresso allongé, doux", price: "200 DA", img: "https://images.unsplash.com/photo-1551030173-122aabc4489c?w=200&q=80" }
   ],
   froid: [
-    { name: "Café glacé", desc: "Espresso froid, lait, glace", price: "300 DA", img: "https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=200&q=80" },
+    { name: "Café glacé", desc: "Espresso froid, lait, glace", price: "300 DA", img: "https://images.unsplash.com/photo-1517701604599-bb29b565090c?w=200&q=80" },
     { name: "Frappuccino", desc: "Café mixé, crème, glace", price: "350 DA", img: "https://images.unsplash.com/photo-1572490122747-3968b75cc699?w=200&q=80" },
-    { name: "Smoothie café", desc: "Café, banane, lait d'amande", price: "380 DA", img: "https://images.unsplash.com/photo-1623930154261-37f8a0fd5d9f?w=200&q=80" }
+    { name: "Smoothie café", desc: "Café, banane, lait d'amande", price: "380 DA", img: "https://images.unsplash.com/photo-1577805947697-89e18249d767?w=200&q=80" }
   ],
   special: [
     { name: "Mocha", desc: "Café, chocolat, lait", price: "320 DA", img: "https://images.unsplash.com/photo-1534778101976-62847782c213?w=200&q=80" },
@@ -45,7 +45,6 @@ tabs.forEach(tab => {
 
 renderMenu("chaud");
 
-// QR Code
 const qrUrl = window.location.href;
 const qrApi = `https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=${encodeURIComponent(qrUrl)}`;
 const qrContainer = document.getElementById("qr-code");
