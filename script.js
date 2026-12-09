@@ -25,7 +25,7 @@ const tabs = document.querySelectorAll(".tab");
 function renderMenu(category) {
   menuList.innerHTML = MENU_ITEMS[category].map(item => `
     <div class="menu-item">
-      <img src="${item.img}" alt="${item.name}" class="menu-item-img" loading="lazy">
+      <img src="${item.img}" alt="${item.name}" class="menu-item-img" loading="lazy" onerror="this.src='https://placehold.co/140x140/f5ede4/6f4e37?text=${encodeURIComponent(item.name)}'">
       <div class="menu-item-info">
         <h3>${item.name}</h3>
         <p>${item.desc}</p>
