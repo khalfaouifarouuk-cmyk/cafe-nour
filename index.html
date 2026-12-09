@@ -1,93 +1,210 @@
 <!DOCTYPE html>
-<html lang="ar" dir="rtl">
+<html lang="fr">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>مقهى نور | Café Nour</title>
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-<style>
-:root{--primary:#4a2c2a;--secondary:#c0392b;--gold:#d4a574;--bg:#fdf6ec;--white:#fff;--wa:#25D366}
-*{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',Tahoma,sans-serif}
-body{background:var(--bg);color:#333;line-height:1.6}
-header{background:linear-gradient(rgba(74,44,42,0.7),rgba(74,44,42,0.7)),url('https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?w=1920&q=80');background-size:cover;background-position:center;background-color:#4a2c2a;height:85vh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;color:var(--white);padding:20px}
-header h1{font-size:3.5rem;margin-bottom:15px;color:var(--gold);text-shadow:2px 2px 8px rgba(0,0,0,0.8)}
-header p{font-size:1.3rem;margin-bottom:25px;max-width:600px}
-.btn{display:inline-block;background:var(--secondary);color:var(--white);padding:14px 35px;text-decoration:none;border-radius:50px;font-weight:bold;transition:.3s;font-size:1.1rem;margin:5px}
-.btn:hover{background:var(--gold);color:var(--primary);transform:translateY(-3px)}
-.btn-gold{background:var(--gold);color:var(--primary)}
-section{padding:60px 20px;max-width:1000px;margin:0 auto;text-align:center}
-h2{font-size:2.2rem;color:var(--primary);margin-bottom:30px;display:inline-block}
-h2::after{content:'';display:block;width:50%;height:4px;background:var(--secondary);margin:10px auto 0;border-radius:2px}
-.menu-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px;margin-top:30px}
-.menu-item{background:var(--white);padding:25px;border-radius:15px;box-shadow:0 4px 15px rgba(0,0,0,0.08);transition:.3s;border-top:4px solid var(--secondary)}
-.menu-item:hover{transform:translateY(-8px);box-shadow:0 8px 25px rgba(0,0,0,0.12)}
-.menu-item i{font-size:2.5rem;color:var(--secondary);margin-bottom:15px}
-.menu-item h3{color:var(--primary);margin-bottom:10px}
-.menu-item .price{color:var(--gold);font-weight:bold;font-size:1.3rem}
-.gallery-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:15px;margin-top:30px}
-.gallery-grid img{width:100%;height:250px;object-fit:cover;border-radius:15px;transition:.3s;box-shadow:0 4px 15px rgba(0,0,0,0.1)}
-.gallery-grid img:hover{transform:scale(1.05);box-shadow:0 8px 25px rgba(0,0,0,0.2)}
-.qr-section{background:var(--primary);color:var(--white);padding:40px 20px;border-radius:15px;margin-top:30px}
-.qr-section h3{color:var(--gold);margin-bottom:20px}
-.qr-code{background:var(--white);padding:20px;border-radius:15px;display:inline-block;margin:20px 0}
-.qr-code img{width:200px;height:200px}
-.contact-info{display:flex;flex-wrap:wrap;justify-content:center;gap:30px;margin-top:30px}
-.contact-card{background:var(--white);padding:25px;border-radius:15px;box-shadow:0 4px 15px rgba(0,0,0,0.08);flex:1;min-width:250px;border-top:4px solid var(--gold)}
-.contact-card h3{color:var(--primary);margin-bottom:15px;text-align:center}
-.contact-card p{margin-bottom:10px;display:flex;align-items:center;gap:10px;justify-content:center}
-.social-links{margin-top:20px;display:flex;justify-content:center;gap:15px}
-.social-links a{color:var(--primary);font-size:1.8rem;text-decoration:none;transition:.3s}
-.social-links a:hover{color:var(--secondary);transform:scale(1.2)}
-.whatsapp-float{position:fixed;bottom:30px;left:30px;background:var(--wa);color:#fff;width:65px;height:65px;border-radius:50%;display:flex;justify-content:center;align-items:center;font-size:32px;box-shadow:2px 2px 15px rgba(0,0,0,0.3);text-decoration:none;z-index:1000;animation:pulse 2s infinite}
-@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(37,211,102,0.7)}70%{box-shadow:0 0 0 20px rgba(37,211,102,0)}100%{box-shadow:0 0 0 0 rgba(37,211,102,0)}}
-footer{background:var(--primary);color:var(--white);text-align:center;padding:25px;margin-top:40px}
-footer p{color:var(--gold)}
-@media(max-width:768px){header h1{font-size:2.5rem}.contact-info{flex-direction:column}}
-</style>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Café Nour ☕ — Le meilleur café d'Algérie</title>
+  <meta name="description" content="Café Nour — Café artisanal, ambiance cosy, livraison rapide. Commandez votre café préféré sur WhatsApp." />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 </head>
 <body>
-<header>
-<h1>☕ مقهى نور</h1>
-<p>أجود أنواع القهوة والشاي في أجواء دافئة ومريحة</p>
-<a href="#menu" class="btn">شوف قائمتنا</a>
-<a href="#contact" class="btn btn-gold">تواصل معنا</a>
-</header>
-<section id="menu">
-<h2>قائمتنا</h2>
-<div class="menu-grid">
-<div class="menu-item"><i class="fas fa-coffee"></i><h3>إسبريسو</h3><p>قهوة إيطالية أصيلة</p><span class="price">150 د.ج</span></div>
-<div class="menu-item"><i class="fas fa-mug-hot"></i><h3>كابتشينو</h3><p>قهوة مع رغوة الحليب</p><span class="price">250 د.ج</span></div>
-<div class="menu-item"><i class="fas fa-glass-whiskey"></i><h3>شاي بالنعناع</h3><p>شاي مغربي تقليدي</p><span class="price">100 د.ج</span></div>
-<div class="menu-item"><i class="fas fa-cookie-bite"></i><h3>كرواسون</h3><p>كرواسون طازج بالزبدة</p><span class="price">120 د.ج</span></div>
-<div class="menu-item"><i class="fas fa-ice-cream"></i><h3>ميلك شيك</h3><p>فانيليا، فراولة، شوكولاتة</p><span class="price">300 د.ج</span></div>
-<div class="menu-item"><i class="fas fa-birthday-cake"></i><h3>تشيز كيك</h3><p>كيك الجبنة الفاخر</p><span class="price">400 د.ج</span></div>
-</div>
-</section>
-<section id="gallery">
-<h2>من أجوائنا</h2>
-<div class="gallery-grid">
-<img src="https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?w=500&q=80" alt="قهوة">
-<img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?w=500&q=80" alt="مقهى">
-<img src="https://images.unsplash.com/photo-1559925393-8be0ec4767c8?w=500&q=80" alt="كابتشينو">
-<img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=500&q=80" alt="أجواء المقهى">
-</div>
-</section>
-<section id="qr">
-<div class="qr-section">
-<h3><i class="fas fa-qrcode"></i> امسح الكود وادخل المقهى مباشرة!</h3>
-<p>شارك هذا الكود مع أصدقائك</p>
-<div class="qr-code"><img src="https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=https://khalfaouifarouuk-cmyk.github.io/cafe-nour/" alt="QR"></div>
-<p style="color:var(--gold);margin-top:15px">📱 امسح بكاميرا هاتفك</p>
-</div>
-</section>
-<section id="contact">
-<h2>تواصل معنا</h2>
-<div class="contact-info">
-<div class="contact-card"><h3><i class="fas fa-clock"></i> مواعيد العمل</h3><p><i class="fas fa-calendar-day"></i> كل الأيام: 7:00 ص - 11:00 م</p><p><i class="fas fa-motorcycle"></i> توصيل مجاني للطلبات فوق 1500 د.ج</p></div>
-<div class="contact-card"><h3><i class="fas fa-map-marker-alt"></i> العنوان</h3><p><i class="fas fa-map-pin"></i> شارع ديدوش مراد، الجزائر العاصمة</p><p><i class="fas fa-phone"></i> +213 551 837 779</p><div class="social-links"><a href="#"><i class="fab fa-instagram"></i></a><a href="#"><i class="fab fa-facebook"></i></a><a href="#"><i class="fab fa-tiktok"></i></a></div></div>
-</div>
-</section>
-<footer><p>© 2024 مقهى نور. جميع الحقوق محفوظة.</p></footer>
-<a href="https://wa.me/213551837779?text=مرحباً،%20أريد%20طلب%20من%20مقهى%20نور" class="whatsapp-float" target="_blank"><i class="fab fa-whatsapp"></i></a>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <a href="#" class="logo">
+        <div class="logo-icon">☕</div>
+        <div class="logo-text">Café <span>Nour</span></div>
+      </a>
+      <a href="https://wa.me/213XXXXXXXXX" class="btn-wa-nav">
+        <svg viewBox="0 0 24 24"><path fill="currentColor" d="M17.5 14.4c-.3-.1-1.7-.8-2-.9-.3-.1-.5-.1-.6.2-.2.3-.7.9-.8 1-.1.2-.3.2-.5.1-.7-.3-1.4-.6-2-1.2-.5-.5-.9-1.1-1.3-1.7-.1-.2 0-.4.1-.5.1-.1.3-.3.4-.5.1-.1.2-.3.2-.4.1-.2 0-.3 0-.5 0-.1-.6-1.5-.8-2-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.4.1-.6.3-.7.7-.9 1.6-.9 2.6.1 1.1.5 2.1 1.2 3 1.4 2 3.1 3.6 5.2 4.6 1 .4 1.7.7 2.5.9.8.2 1.5.2 2.3.1.8-.1 1.7-.7 1.9-1.4.2-.7.2-1.3.1-1.4-.1-.1-.3-.2-.6-.3zM12 2a10 10 0 0 0-8.6 15l-1.3 4.7 4.8-1.3A10 10 0 1 0 12 2z"/></svg>
+        Commander
+      </a>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <div class="hero-badge">✦ Café Artisanal — Algérie</div>
+      <h1>L'arôme du<br><span class="accent-text">bonheur</span></h1>
+      <p class="hero-subtitle">
+        Café frais, ambiance cosy, service rapide — Commandez sur WhatsApp 📱
+      </p>
+      <div class="hero-features">
+        <div class="hero-feature">
+          <span class="feature-icon">☕</span>
+          <span>Café premium</span>
+        </div>
+        <div class="hero-feature">
+          <span class="feature-icon">🚚</span>
+          <span>Livraison rapide</span>
+        </div>
+        <div class="hero-feature">
+          <span class="feature-icon">💎</span>
+          <span>Qualité garantie</span>
+        </div>
+      </div>
+      <div class="hero-cta">
+        <a href="#menu" class="btn-primary">Voir le menu</a>
+        <a href="https://wa.me/213XXXXXXXXX" class="btn-outline">
+          📱 Commander
+        </a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat">
+          <div class="stat-number">500+</div>
+          <div class="stat-label">Clients</div>
+        </div>
+        <div class="stat">
+          <div class="stat-number">15+</div>
+          <div class="stat-label">Boissons</div>
+        </div>
+        <div class="stat">
+          <div class="stat-number">4.9★</div>
+          <div class="stat-label">Note</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MARQUEE -->
+  <div class="marquee">
+    <div class="marquee-content">
+      <span>ESPRESSO</span><span class="sep">✦</span>
+      <span>CAPPUCCINO</span><span class="sep">✦</span>
+      <span>LATTE</span><span class="sep">✦</span>
+      <span>MOCHA</span><span class="sep">✦</span>
+      <span>MATCHA</span><span class="sep">✦</span>
+      <span>CHOCOLAT</span><span class="sep">✦</span>
+    </div>
+  </div>
+
+  <!-- MENU -->
+  <section class="menu" id="menu">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-badge">✦ Notre menu</div>
+        <h2>Les <span class="accent-text">Favoris</span></h2>
+        <p>Choisissez votre boisson préférée</p>
+      </div>
+      <div class="menu-grid" id="menu-grid"></div>
+    </div>
+  </section>
+
+  <!-- WHY US -->
+  <section class="why-us">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-badge">✦ Pourquoi nous</div>
+        <h2>L'expérience <span class="accent-text">Café Nour</span></h2>
+      </div>
+      <div class="why-grid">
+        <div class="why-item">
+          <div class="why-icon">🌱</div>
+          <h3>Grains frais</h3>
+          <p>Café torréfié chaque semaine</p>
+        </div>
+        <div class="why-item">
+          <div class="why-icon">👨‍🍳</div>
+          <h3>Baristas experts</h3>
+          <p>Préparé avec passion</p>
+        </div>
+        <div class="why-item">
+          <div class="why-icon">🏠</div>
+          <h3>Ambiance cosy</h3>
+          <p>Un espace pour se détendre</p>
+        </div>
+        <div class="why-item">
+          <div class="why-icon">🚚</div>
+          <h3>Livraison rapide</h3>
+          <p>En 30 minutes chez vous</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- STEPS -->
+  <section class="steps">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-badge">✦ Simple & rapide</div>
+        <h2>Comment <span class="accent-text">commander</span></h2>
+      </div>
+      <div class="steps-grid">
+        <div class="step">
+          <div class="step-number">1</div>
+          <h3>Choisissez</h3>
+          <p>Votre boisson préférée</p>
+        </div>
+        <div class="step">
+          <div class="step-number">2</div>
+          <h3>Commandez</h3>
+          <p>Via WhatsApp</p>
+        </div>
+        <div class="step">
+          <div class="step-number">3</div>
+          <h3>Dégustez</h3>
+          <p>Livré chez vous ☕</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta-section">
+    <div class="container">
+      <h2>Prêt pour votre <span class="accent-text">café</span> ?</h2>
+      <p>Commandez maintenant et recevez votre café en 30 minutes.</p>
+      <a href="https://wa.me/213XXXXXXXXX" class="btn-wa-large">
+        <svg viewBox="0 0 24 24"><path fill="currentColor" d="M17.5 14.4c-.3-.1-1.7-.8-2-.9-.3-.1-.5-.1-.6.2-.2.3-.7.9-.8 1-.1.2-.3.2-.5.1-.7-.3-1.4-.6-2-1.2-.5-.5-.9-1.1-1.3-1.7-.1-.2 0-.4.1-.5.1-.1.3-.3.4-.5.1-.1.2-.3.2-.4.1-.2 0-.3 0-.5 0-.1-.6-1.5-.8-2-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.4.1-.6.3-.7.7-.9 1.6-.9 2.6.1 1.1.5 2.1 1.2 3 1.4 2 3.1 3.6 5.2 4.6 1 .4 1.7.7 2.5.9.8.2 1.5.2 2.3.1.8-.1 1.7-.7 1.9-1.4.2-.7.2-1.3.1-1.4-.1-.1-.3-.2-.6-.3zM12 2a10 10 0 0 0-8.6 15l-1.3 4.7 4.8-1.3A10 10 0 1 0 12 2z"/></svg>
+        Commander sur WhatsApp
+      </a>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer" id="contact">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="logo">
+            <div class="logo-icon">☕</div>
+            <div class="logo-text">Café <span>Nour</span></div>
+          </div>
+          <p>Café artisanal algérien.<br>Livraison rapide 🚚</p>
+        </div>
+        <div class="footer-links">
+          <h4>Navigation</h4>
+          <a href="#home">Accueil</a>
+          <a href="#menu">Menu</a>
+          <a href="#contact">Contact</a>
+        </div>
+        <div class="footer-links">
+          <h4>Contact</h4>
+          <a href="https://wa.me/213XXXXXXXXX">💬 WhatsApp</a>
+          <a href="#">📍 Alger, Algérie</a>
+        </div>
+        <div class="footer-qr">
+          <h4>Scan QR</h4>
+          <div class="qr-code" id="qr-code"></div>
+          <p class="qr-text">Scannez pour visiter</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2024 Café Nour — Tous droits réservés ☕</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- FLOATING WHATSAPP -->
+  <a href="https://wa.me/213XXXXXXXXX" class="fab-wa" aria-label="WhatsApp">
+    <svg viewBox="0 0 24 24"><path fill="currentColor" d="M17.5 14.4c-.3-.1-1.7-.8-2-.9-.3-.1-.5-.1-.6.2-.2.3-.7.9-.8 1-.1.2-.3.2-.5.1-.7-.3-1.4-.6-2-1.2-.5-.5-.9-1.1-1.3-1.7-.1-.2 0-.4.1-.5.1-.1.3-.3.4-.5.1-.1.2-.3.2-.4.1-.2 0-.3 0-.5 0-.1-.6-1.5-.8-2-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.4.1-.6.3-.7.7-.9 1.6-.9 2.6.1 1.1.5 2.1 1.2 3 1.4 2 3.1 3.6 5.2 4.6 1 .4 1.7.7 2.5.9.8.2 1.5.2 2.3.1.8-.1 1.7-.7 1.9-1.4.2-.7.2-1.3.1-1.4-.1-.1-.3-.2-.6-.3zM12 2a10 10 0 0 0-8.6 15l-1.3 4.7 4.8-1.3A10 10 0 1 0 12 2z"/></svg>
+  </a>
+
+  <script src="script.js"></script>
 </body>
 </html>
