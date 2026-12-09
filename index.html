@@ -4,10 +4,10 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Café Nour ☕ — Le meilleur café d'Algérie</title>
-  <meta name="description" content="Café Nour — Café artisanal, ambiance cosy, livraison rapide. Commandez votre café préféré sur WhatsApp." />
+  <meta name="description" content="Café Nour — Café artisanal, ambiance cosy, livraison rapide." />
   <link rel="stylesheet" href="style.css" />
   <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Manrope:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
 </head>
 <body>
 
@@ -25,130 +25,185 @@
     </div>
   </nav>
 
-  <!-- HERO -->
+  <!-- HERO (SPLIT LAYOUT) -->
   <section class="hero" id="home">
-    <div class="hero-overlay"></div>
-    <div class="hero-content">
-      <div class="hero-badge">✦ Café Artisanal — Algérie</div>
-      <h1>L'arôme du<br><span class="accent-text">bonheur</span></h1>
-      <p class="hero-subtitle">
-        Café frais, ambiance cosy, service rapide — Commandez sur WhatsApp 📱
-      </p>
-      <div class="hero-features">
-        <div class="hero-feature">
-          <span class="feature-icon">☕</span>
-          <span>Café premium</span>
+    <div class="hero-bg"></div>
+    <div class="container hero-inner">
+      <div class="hero-text">
+        <div class="hero-badge">✦ Depuis 2020</div>
+        <h1>Le goût<br><em>authentique</em><br>du café</h1>
+        <p class="hero-subtitle">
+          Des grains sélectionnés, torréfiés avec passion, préparés par nos baristas experts.
+        </p>
+        <div class="hero-cta">
+          <a href="#menu" class="btn-primary">Découvrir le menu</a>
+          <a href="https://wa.me/213XXXXXXXXX" class="btn-link">
+            Commander →
+          </a>
         </div>
-        <div class="hero-feature">
-          <span class="feature-icon">🚚</span>
-          <span>Livraison rapide</span>
-        </div>
-        <div class="hero-feature">
-          <span class="feature-icon">💎</span>
-          <span>Qualité garantie</span>
+        <div class="hero-stats">
+          <div class="stat">
+            <div class="stat-number">500+</div>
+            <div class="stat-label">Clients fidèles</div>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat">
+            <div class="stat-number">4.9★</div>
+            <div class="stat-label">Note moyenne</div>
+          </div>
         </div>
       </div>
-      <div class="hero-cta">
-        <a href="#menu" class="btn-primary">Voir le menu</a>
-        <a href="https://wa.me/213XXXXXXXXX" class="btn-outline">
-          📱 Commander
-        </a>
-      </div>
-      <div class="hero-stats">
-        <div class="stat">
-          <div class="stat-number">500+</div>
-          <div class="stat-label">Clients</div>
-        </div>
-        <div class="stat">
-          <div class="stat-number">15+</div>
-          <div class="stat-label">Boissons</div>
-        </div>
-        <div class="stat">
-          <div class="stat-number">4.9★</div>
-          <div class="stat-label">Note</div>
+      <div class="hero-visual">
+        <div class="hero-circle"></div>
+        <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=600&q=80" alt="Café" class="hero-img">
+        <div class="hero-float-card">
+          <span class="float-icon">☕</span>
+          <div>
+            <strong>Frais du jour</strong>
+            <span>Torréfié ce matin</span>
+          </div>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- MARQUEE -->
-  <div class="marquee">
-    <div class="marquee-content">
-      <span>ESPRESSO</span><span class="sep">✦</span>
-      <span>CAPPUCCINO</span><span class="sep">✦</span>
-      <span>LATTE</span><span class="sep">✦</span>
-      <span>MOCHA</span><span class="sep">✦</span>
-      <span>MATCHA</span><span class="sep">✦</span>
-      <span>CHOCOLAT</span><span class="sep">✦</span>
+  <!-- FEATURES BAR -->
+  <section class="features-bar">
+    <div class="container features-grid">
+      <div class="feature-item">
+        <span class="feature-icon">🌱</span>
+        <div>
+          <strong>Grains bio</strong>
+          <span>100% naturels</span>
+        </div>
+      </div>
+      <div class="feature-item">
+        <span class="feature-icon">👨‍🍳</span>
+        <div>
+          <strong>Baristas experts</strong>
+          <span>Formés en Italie</span>
+        </div>
+      </div>
+      <div class="feature-item">
+        <span class="feature-icon">🚚</span>
+        <div>
+          <strong>Livraison 30min</strong>
+          <span>Toute la ville</span>
+        </div>
+      </div>
     </div>
-  </div>
+  </section>
 
-  <!-- MENU -->
+  <!-- MENU (LISTE CLASSIQUE) -->
   <section class="menu" id="menu">
     <div class="container">
       <div class="section-header">
-        <div class="section-badge">✦ Notre menu</div>
-        <h2>Les <span class="accent-text">Favoris</span></h2>
-        <p>Choisissez votre boisson préférée</p>
+        <div class="section-badge">Notre carte</div>
+        <h2>Les <em>incontournables</em></h2>
+        <p>Chaque tasse raconte une histoire</p>
       </div>
-      <div class="menu-grid" id="menu-grid"></div>
+
+      <div class="menu-tabs">
+        <button class="tab active" data-tab="chaud">☕ Chaud</button>
+        <button class="tab" data-tab="froid">🧊 Froid</button>
+        <button class="tab" data-tab="special">✨ Spécial</button>
+      </div>
+
+      <div class="menu-list" id="menu-list"></div>
     </div>
   </section>
 
-  <!-- WHY US -->
-  <section class="why-us">
+  <!-- GALLERY -->
+  <section class="gallery">
     <div class="container">
       <div class="section-header">
-        <div class="section-badge">✦ Pourquoi nous</div>
-        <h2>L'expérience <span class="accent-text">Café Nour</span></h2>
+        <div class="section-badge">Ambiance</div>
+        <h2>Notre <em>univers</em></h2>
       </div>
-      <div class="why-grid">
-        <div class="why-item">
-          <div class="why-icon">🌱</div>
-          <h3>Grains frais</h3>
-          <p>Café torréfié chaque semaine</p>
-        </div>
-        <div class="why-item">
-          <div class="why-icon">👨‍🍳</div>
-          <h3>Baristas experts</h3>
-          <p>Préparé avec passion</p>
-        </div>
-        <div class="why-item">
-          <div class="why-icon">🏠</div>
-          <h3>Ambiance cosy</h3>
-          <p>Un espace pour se détendre</p>
-        </div>
-        <div class="why-item">
-          <div class="why-icon">🚚</div>
-          <h3>Livraison rapide</h3>
-          <p>En 30 minutes chez vous</p>
-        </div>
+      <div class="gallery-grid">
+        <img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?w=400&q=80" alt="Café" loading="lazy">
+        <img src="https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?w=400&q=80" alt="Intérieur" loading="lazy">
+        <img src="https://images.unsplash.com/photo-1442512595331-e89e73853f31?w=400&q=80" alt="Préparation" loading="lazy">
+        <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=400&q=80" alt="Latte art" loading="lazy">
       </div>
     </div>
   </section>
 
-  <!-- STEPS -->
+  <!-- STEPS (TIMELINE) -->
   <section class="steps">
     <div class="container">
       <div class="section-header">
-        <div class="section-badge">✦ Simple & rapide</div>
-        <h2>Comment <span class="accent-text">commander</span></h2>
+        <div class="section-badge">Comment ça marche</div>
+        <h2>Commander en <em>3 étapes</em></h2>
       </div>
-      <div class="steps-grid">
-        <div class="step">
-          <div class="step-number">1</div>
-          <h3>Choisissez</h3>
-          <p>Votre boisson préférée</p>
+      <div class="timeline">
+        <div class="timeline-item">
+          <div class="timeline-dot">1</div>
+          <div class="timeline-content">
+            <h3>Choisissez</h3>
+            <p>Votre boisson préférée dans notre menu</p>
+          </div>
         </div>
-        <div class="step">
-          <div class="step-number">2</div>
-          <h3>Commandez</h3>
-          <p>Via WhatsApp</p>
+        <div class="timeline-line"></div>
+        <div class="timeline-item">
+          <div class="timeline-dot">2</div>
+          <div class="timeline-content">
+            <h3>Commandez</h3>
+            <p>Envoyez votre commande via WhatsApp</p>
+          </div>
         </div>
-        <div class="step">
-          <div class="step-number">3</div>
-          <h3>Dégustez</h3>
-          <p>Livré chez vous ☕</p>
+        <div class="timeline-line"></div>
+        <div class="timeline-item">
+          <div class="timeline-dot">3</div>
+          <div class="timeline-content">
+            <h3>Dégustez</h3>
+            <p>Livré chaud chez vous en 30 minutes</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section class="testimonials">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-badge">Témoignages</div>
+        <h2>Ce qu'ils en <em>disent</em></h2>
+      </div>
+      <div class="testimonials-grid">
+        <div class="testimonial">
+          <div class="testimonial-stars">★★★★★</div>
+          <p>"Le meilleur cappuccino d'Alger ! L'ambiance est incroyable et le service rapide."</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">S</div>
+            <div>
+              <strong>Sara M.</strong>
+              <span>Cliente fidèle</span>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial">
+          <div class="testimonial-stars">★★★★★</div>
+          <p>"Je commande tous les matins avant le travail. Qualité constante et livraison ponctuelle."</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">K</div>
+            <div>
+              <strong>Karim B.</strong>
+              <span>Depuis 2 ans</span>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial">
+          <div class="testimonial-stars">★★★★★</div>
+          <p>"Le matcha latte est une tuerie ! Et le QR code sur la table, super pratique."</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">A</div>
+            <div>
+              <strong>Amina R.</strong>
+              <span>Étudiante</span>
+            </div>
+          </div>
         </div>
       </div>
     </div>
@@ -157,12 +212,14 @@
   <!-- CTA -->
   <section class="cta-section">
     <div class="container">
-      <h2>Prêt pour votre <span class="accent-text">café</span> ?</h2>
-      <p>Commandez maintenant et recevez votre café en 30 minutes.</p>
-      <a href="https://wa.me/213XXXXXXXXX" class="btn-wa-large">
-        <svg viewBox="0 0 24 24"><path fill="currentColor" d="M17.5 14.4c-.3-.1-1.7-.8-2-.9-.3-.1-.5-.1-.6.2-.2.3-.7.9-.8 1-.1.2-.3.2-.5.1-.7-.3-1.4-.6-2-1.2-.5-.5-.9-1.1-1.3-1.7-.1-.2 0-.4.1-.5.1-.1.3-.3.4-.5.1-.1.2-.3.2-.4.1-.2 0-.3 0-.5 0-.1-.6-1.5-.8-2-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.4.1-.6.3-.7.7-.9 1.6-.9 2.6.1 1.1.5 2.1 1.2 3 1.4 2 3.1 3.6 5.2 4.6 1 .4 1.7.7 2.5.9.8.2 1.5.2 2.3.1.8-.1 1.7-.7 1.9-1.4.2-.7.2-1.3.1-1.4-.1-.1-.3-.2-.6-.3zM12 2a10 10 0 0 0-8.6 15l-1.3 4.7 4.8-1.3A10 10 0 1 0 12 2z"/></svg>
-        Commander sur WhatsApp
-      </a>
+      <div class="cta-inner">
+        <h2>Votre prochain café<br><em>vous attend</em></h2>
+        <p>Commandez maintenant et savourez l'excellence</p>
+        <a href="https://wa.me/213XXXXXXXXX" class="btn-wa-large">
+          <svg viewBox="0 0 24 24"><path fill="currentColor" d="M17.5 14.4c-.3-.1-1.7-.8-2-.9-.3-.1-.5-.1-.6.2-.2.3-.7.9-.8 1-.1.2-.3.2-.5.1-.7-.3-1.4-.6-2-1.2-.5-.5-.9-1.1-1.3-1.7-.1-.2 0-.4.1-.5.1-.1.3-.3.4-.5.1-.1.2-.3.2-.4.1-.2 0-.3 0-.5 0-.1-.6-1.5-.8-2-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.4.1-.6.3-.7.7-.9 1.6-.9 2.6.1 1.1.5 2.1 1.2 3 1.4 2 3.1 3.6 5.2 4.6 1 .4 1.7.7 2.5.9.8.2 1.5.2 2.3.1.8-.1 1.7-.7 1.9-1.4.2-.7.2-1.3.1-1.4-.1-.1-.3-.2-.6-.3zM12 2a10 10 0 0 0-8.6 15l-1.3 4.7 4.8-1.3A10 10 0 1 0 12 2z"/></svg>
+          Commander sur WhatsApp
+        </a>
+      </div>
     </div>
   </section>
 
@@ -184,9 +241,9 @@
           <a href="#contact">Contact</a>
         </div>
         <div class="footer-links">
-          <h4>Contact</h4>
-          <a href="https://wa.me/213XXXXXXXXX">💬 WhatsApp</a>
-          <a href="#">📍 Alger, Algérie</a>
+          <h4>Horaires</h4>
+          <span>Lun-Ven: 7h-22h</span>
+          <span>Sam-Dim: 8h-23h</span>
         </div>
         <div class="footer-qr">
           <h4>Scan QR</h4>
